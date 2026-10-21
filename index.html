@@ -138,6 +138,9 @@
   .reveal{ opacity:0; transform:translateY(16px); transition:opacity 0.7s ease, transform 0.7s ease; }
   .reveal.in{ opacity:1; transform:translateY(0); }
   @media (prefers-reduced-motion: reduce){ .reveal{ transition:none; opacity:1; transform:none; } }
+
+  /* brand name: πάντα σε μία γραμμή */
+  .brand{ white-space:nowrap; }
 </style>
 </head>
 <body>
@@ -267,7 +270,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="fnote">zenous — μέρος του let's be mindful</div>
+    <div class="fnote">zenous — μέρος του <span class="brand">let's be mindful</span></div>
     <a class="flink" href="https://www.letsbemindful.gr" target="_blank" rel="noopener">letsbemindful.gr</a>
   </div>
 </footer>
