@@ -159,7 +159,7 @@
     <a class="brandmark" href="/"><img class="brand-logo" src="/zenous-logo.png" alt="" width="16" height="30">zenous</a>
     <div class="nav-right">
       <a class="lang-toggle" href="en/index.html">EN</a>
-      <a class="nav-cta" href="mailto:pekechag@gmail.com" onclick="copyEmail(event)">Επικοινωνία</a>
+      <a class="nav-cta" href="mailto:zenous@letsbemindful.gr" onclick="copyEmail(event)">Επικοινωνία</a>
     </div>
   </div>
 </nav>
@@ -274,7 +274,7 @@
     <p class="eyebrow" style="justify-content:center;">Ενδιαφέρεσαι;</p>
     <h2>Ενημερώσου άμεσα και <em>αποκλειστικά</em> για την κυκλοφορία του zenous.</h2>
     <p class="body-text">Το zenous σχεδιάζεται αυτή τη στιγμή. Αν εκπροσωπείς μια ομάδα, ένα HR τμήμα, ή έναν Οργανισμό που ενδιαφέρεται, ή εάν είσαι εργαζόμενη/ος και επιθυμείς να εφαρμόσεις το mindfulness στην επαγγελματική σου ζωή, στείλε μας ένα email — θα είσαι από τους πρώτους που θα ενημερωθούν για τις εξελίξεις.</p>
-    <a class="btn-primary" href="mailto:pekechag@gmail.com" onclick="copyEmail(event)">Επικοινώνησε μαζί μας →</a>
+    <a class="btn-primary" href="mailto:zenous@letsbemindful.gr" onclick="copyEmail(event)">Επικοινώνησε μαζί μας →</a>
   </div>
 </section>
 
@@ -295,7 +295,7 @@
   function copyEmail(e) {
     const el = e.currentTarget;
     const original = el.textContent;
-    navigator.clipboard?.writeText('pekechag@gmail.com').then(() => {
+    navigator.clipboard?.writeText('zenous@letsbemindful.gr').then(() => {
       el.textContent = 'Αντιγράφηκε! ✓';
       setTimeout(() => { el.textContent = original; }, 2000);
     }).catch(() => {});

@@ -159,7 +159,7 @@
     <a class="brandmark" href="/en/"><img class="brand-logo" src="/zenous-logo.png" alt="" width="16" height="30">zenous</a>
     <div class="nav-right">
       <a class="lang-toggle" href="../index.html">ΕΛ</a>
-      <a class="nav-cta" href="mailto:pekechag@gmail.com" onclick="copyEmail(event)">Contact</a>
+      <a class="nav-cta" href="mailto:zenous@letsbemindful.gr" onclick="copyEmail(event)">Contact</a>
     </div>
   </div>
 </nav>
@@ -274,7 +274,7 @@
     <p class="eyebrow" style="justify-content:center;">Interested?</p>
     <h2>Get informed directly and <em>exclusively</em> about the zenous launch.</h2>
     <p class="body-text">zenous is currently under development. If you represent a team, an HR department, or an organization that is interested - or if you are an employee who wants to bring mindfulness into your professional life - send us an email. You'll be among the first to hear about new developments.</p>
-    <a class="btn-primary" href="mailto:pekechag@gmail.com" onclick="copyEmail(event)">Get in touch →</a>
+    <a class="btn-primary" href="mailto:zenous@letsbemindful.gr" onclick="copyEmail(event)">Get in touch →</a>
   </div>
 </section>
 
@@ -295,7 +295,7 @@
   function copyEmail(e) {
     const el = e.currentTarget;
     const original = el.textContent;
-    navigator.clipboard?.writeText('pekechag@gmail.com').then(() => {
+    navigator.clipboard?.writeText('zenous@letsbemindful.gr').then(() => {
       el.textContent = 'Copied! ✓';
       setTimeout(() => { el.textContent = original; }, 2000);
     }).catch(() => {});
