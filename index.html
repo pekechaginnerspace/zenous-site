@@ -144,13 +144,19 @@
 
   /* brand name: πάντα σε μία γραμμή */
   .brand{ white-space:nowrap; }
+
+  /* λογότυπο zenous */
+  .brandmark{ display:inline-flex; align-items:center; gap:10px; text-decoration:none; }
+  .brand-logo{ height:30px; width:auto; display:block; }
+  .hero-mark{ height:72px; width:auto; display:block; margin-bottom:22px; }
+  @media(max-width:640px){ .hero-mark{ height:56px; margin-bottom:18px; } }
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <div class="brandmark">zenous</div>
+    <a class="brandmark" href="/"><img class="brand-logo" src="/zenous-logo.png" alt="" width="16" height="30">zenous</a>
     <div class="nav-right">
       <a class="lang-toggle" href="en/index.html">EN</a>
       <a class="nav-cta" href="mailto:pekechag@gmail.com" onclick="copyEmail(event)">Επικοινωνία</a>
@@ -161,6 +167,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="reveal">
+      <img class="hero-mark" src="/zenous-logo.png" alt="zenous" width="39" height="72">
       <p class="eyebrow">Έρχεται σύντομα · Android & iOS</p>
       <h1>Grounded me. <em>Stronger we.</em></h1>
       <p class="lede">Το zenous φέρνει την ενσυνειδητότητα στους χώρους εργασίας με υψηλές απαιτήσεις και παραγωγικότητα. Καλλιεργεί τη γείωση, ενθαρρύνει τη σφαιρική σκέψη, τροχοδρομεί τις αποτελεσματικές αποφάσεις, ενισχύει την ανθεκτικότητα. Από το Άτομο, στην Ομάδα, στον Οργανισμό.</p>
